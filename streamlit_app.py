@@ -38,3 +38,23 @@ elif page == "Contact Us":
     st.title("Contact Us")
     st.write("Email: support@stoictechnologies.in")
     st.write("Address: [Your Office Address Here]") # Razorpay needs a physical address
+    import streamlit as st
+
+# Mandatory for bots to see a structured page
+st.set_page_config(page_title="Stoic Technologies", layout="centered")
+
+st.title("🛡️ Stoic Technologies")
+st.subheader("Quantitative Trading Infrastructure")
+
+# Bot-friendly description
+st.write("""
+Stoic Technologies provides automated execution bridges for Indian Equity markets. 
+Our systems integrate with major SEBI-registered brokers to automate mathematical 
+trading models with zero manual intervention.
+""")
+
+# Compliance links must be visible
+st.sidebar.header("Legal & Support")
+st.sidebar.page_link("http://stoic-technologies.streamlit.app", label="Terms of Service")
+st.sidebar.page_link("http://stoic-technologies.streamlit.app", label="Privacy Policy")
+st.sidebar.write("Contact: support@stoictechnologies.in")
